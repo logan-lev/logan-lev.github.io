@@ -1,0 +1,108 @@
+const projects = [
+  {
+    title: 'ExoCollect',
+    description:
+      'An educational gaming platform that procedurally generates virtual planets for hands-on astronomy learning. Features user authentication, player profiles, progression systems, and competitive leaderboards. Deployed to production.',
+    tags: ['Django', 'JavaScript', 'Python', 'REST APIs', 'SQLite'],
+    github: 'https://github.com/logan-lev/ExoCollect',
+    gradient: 'from-indigo-500 to-violet-600',
+    icon: '🪐',
+    badge: 'Live',
+  },
+  {
+    title: 'Companion Crafter',
+    description:
+      'A sophisticated D&D 5e character creation and management web app. Multi-step character builder with live feedback, searchable item catalog, inventory management, auto-generated attacks, and currency handling.',
+    tags: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS'],
+    github: 'https://github.com/logan-lev/Companion-Crafter-v3',
+    gradient: 'from-violet-500 to-purple-600',
+    icon: '⚔️',
+    badge: null,
+  },
+  {
+    title: 'Gym Client Management',
+    description:
+      'Full-stack web app for personal trainers to manage clients and track fitness progress. Features client profiles, health metrics (BMI, weight, measurements), historical trend analysis, and an intuitive dashboard.',
+    tags: ['Flask', 'Python', 'SQLite', 'Bootstrap', 'HTML/CSS'],
+    github: 'https://github.com/logan-lev/gym-client-management',
+    gradient: 'from-emerald-500 to-cyan-600',
+    icon: '💪',
+    badge: null,
+  },
+  {
+    title: 'Hydrogen Workforce Scraper',
+    description:
+      'University of Delaware capstone in partnership with EPRI. A modular web scraping pipeline tracking hydrogen-related university courses nationwide — processed 50+ universities with 92% coverage of priority institutions.',
+    tags: ['Python', 'BeautifulSoup', 'Data Cleaning', 'Makefile'],
+    github: 'https://github.com/logan-lev/hydrogen-workforce-scraper',
+    gradient: 'from-yellow-500 to-orange-500',
+    icon: '⚗️',
+    badge: 'Capstone',
+  },
+]
+
+export default function Projects() {
+  return (
+    <section id="projects" className="section-padding max-w-5xl mx-auto">
+      <div className="text-center mb-12">
+        <h2 className="text-3xl font-bold mb-2">
+          Featured <span className="gradient-text">Projects</span>
+        </h2>
+        <div className="w-12 h-1 bg-gradient-to-r from-indigo-500 to-violet-600 rounded mx-auto" />
+      </div>
+
+      <div className="grid md:grid-cols-2 gap-6">
+        {projects.map(({ title, description, tags, github, gradient, icon, badge }) => (
+          <div
+            key={title}
+            className="glass rounded-2xl p-6 flex flex-col hover:bg-white/[0.06] transition-colors group"
+          >
+            {/* Header */}
+            <div className="flex items-start justify-between mb-4">
+              <div className="flex items-center gap-3">
+                <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${gradient} flex items-center justify-center text-xl shadow-lg`}>
+                  {icon}
+                </div>
+                <div>
+                  <h3 className="font-bold text-white group-hover:text-indigo-300 transition-colors">
+                    {title}
+                  </h3>
+                  {badge && (
+                    <span className={`text-xs px-2 py-0.5 rounded-full bg-gradient-to-r ${gradient} text-white font-medium`}>
+                      {badge}
+                    </span>
+                  )}
+                </div>
+              </div>
+              <a
+                href={github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-slate-400 hover:text-indigo-400 transition-colors"
+                aria-label={`GitHub — ${title}`}
+              >
+                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path fillRule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clipRule="evenodd" />
+                </svg>
+              </a>
+            </div>
+
+            {/* Description */}
+            <p className="text-slate-400 text-sm leading-relaxed flex-1 mb-5">
+              {description}
+            </p>
+
+            {/* Tags */}
+            <div className="flex flex-wrap gap-2">
+              {tags.map((tag) => (
+                <span key={tag} className="text-xs px-2.5 py-1 rounded-full bg-white/5 text-slate-400 border border-white/10">
+                  {tag}
+                </span>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  )
+}
