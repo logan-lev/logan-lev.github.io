@@ -4,17 +4,17 @@ const projects = [
     description:
       'An educational gaming platform that procedurally generates virtual planets for hands-on astronomy learning. Features user authentication, player profiles, progression systems, and competitive leaderboards. Deployed to production.',
     tags: ['Django', 'JavaScript', 'Python', 'REST APIs', 'SQLite'],
-    github: 'https://github.com/logan-lev/ExoCollect',
+    github: 'https://github.com/logan-lev/exocollect',
     gradient: 'from-indigo-500 to-violet-600',
     icon: '🪐',
-    badge: 'Live',
+    badge: 'Alpha',
   },
   {
     title: 'Companion Crafter',
     description:
       'A sophisticated D&D 5e character creation and management web app. Multi-step character builder with live feedback, searchable item catalog, inventory management, auto-generated attacks, and currency handling.',
     tags: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS'],
-    github: 'https://github.com/logan-lev/Companion-Crafter-v3',
+    github: 'https://github.com/logan-lev/companion-crafter-v3',
     gradient: 'from-violet-500 to-purple-600',
     icon: '⚔️',
     badge: null,
@@ -24,7 +24,7 @@ const projects = [
     description:
       'Full-stack web app for personal trainers to manage clients and track fitness progress. Features client profiles, health metrics (BMI, weight, measurements), historical trend analysis, and an intuitive dashboard.',
     tags: ['Flask', 'Python', 'SQLite', 'Bootstrap', 'HTML/CSS'],
-    github: 'https://github.com/logan-lev/gym-client-management',
+    github: 'https://github.com/logan-lev/gym_client_management_system',
     gradient: 'from-emerald-500 to-cyan-600',
     icon: '💪',
     badge: null,
@@ -34,7 +34,7 @@ const projects = [
     description:
       'University of Delaware capstone in partnership with EPRI. A modular web scraping pipeline tracking hydrogen-related university courses nationwide — processed 50+ universities with 92% coverage of priority institutions.',
     tags: ['Python', 'BeautifulSoup', 'Data Cleaning', 'Makefile'],
-    github: 'https://github.com/logan-lev/hydrogen-workforce-scraper',
+    github: 'https://github.com/logan-lev/capstone_project',
     gradient: 'from-yellow-500 to-orange-500',
     icon: '⚗️',
     badge: 'Capstone',

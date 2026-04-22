@@ -39,9 +39,11 @@ export default function Hero() {
       <div className="relative z-10 text-center max-w-4xl mx-auto px-6">
         {/* Avatar */}
         <div className="animate-float mb-8 inline-flex">
-          <div className="w-24 h-24 rounded-full bg-gradient-to-br from-indigo-500 to-violet-600 flex items-center justify-center text-3xl font-bold text-white shadow-2xl shadow-indigo-500/30">
-            LL
-          </div>
+          <img
+            src="/headshot.jpeg"
+            alt="Logan Levine"
+            className="w-24 h-24 rounded-full object-cover shadow-2xl shadow-indigo-500/30 ring-2 ring-indigo-500/40"
+          />
         </div>
 
         <p className="text-indigo-400 font-medium tracking-widest uppercase text-sm mb-4">

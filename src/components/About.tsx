@@ -3,9 +3,11 @@ export default function About() {
     <section id="about" className="section-padding max-w-5xl mx-auto">
       <div className="flex flex-col md:flex-row gap-12 items-center">
         <div className="flex-shrink-0">
-          <div className="w-36 h-36 rounded-2xl bg-gradient-to-br from-indigo-500 to-violet-600 flex items-center justify-center text-5xl font-bold text-white shadow-2xl shadow-indigo-500/20">
-            LL
-          </div>
+          <img
+            src="/headshot.jpeg"
+            alt="Logan Levine"
+            className="w-36 h-36 rounded-2xl object-cover shadow-2xl shadow-indigo-500/20 ring-2 ring-indigo-500/30"
+          />
         </div>
         <div>
           <h2 className="text-3xl font-bold mb-2">
