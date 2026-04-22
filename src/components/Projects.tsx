@@ -20,7 +20,7 @@ const projects = [
     badge: null,
   },
   {
-    title: 'Gym Client Management',
+    title: 'FitTrack',
     description:
       'Full-stack web app for personal trainers to manage clients and track fitness progress. Features client profiles, health metrics (BMI, weight, measurements), historical trend analysis, and an intuitive dashboard.',
     tags: ['Flask', 'Python', 'SQLite', 'Bootstrap', 'HTML/CSS'],
