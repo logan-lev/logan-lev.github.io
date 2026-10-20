@@ -1,5 +1,18 @@
 const experiences = [
   {
+    company: 'Jerseystem',
+    role: 'AI Implementation Strategist',
+    period: 'May 2026 – Present',
+    tools: ['Google Gemini', 'NotebookLM', 'AI Adoption Metrics'],
+    bullets: [
+      'Evaluated Google Gemini and NotebookLM for a nonprofit education environment, identifying high-impact use cases.',
+      'Designed an AI usage tracking system with adoption metrics.',
+      'Produced reports to guide leadership decisions.',
+    ],
+    accent: 'from-sky-500 to-indigo-500',
+    dot: 'bg-sky-500',
+  },
+  {
     company: 'ExoCollect',
     role: 'Co-Founder & Full-Stack Developer',
     period: 'Aug 2025 – Present',
@@ -41,7 +54,7 @@ const experiences = [
   {
     company: 'Code Ninjas',
     role: 'Coding Instructor',
-    period: 'Summers 2022 – 2023',
+    period: 'Summers 2022 – 2023, Feb 2026 – Present',
     tools: ['Python', 'JavaScript', 'Scratch'],
     bullets: [
       'Mentored 50+ students in programming fundamentals through hands-on projects.',

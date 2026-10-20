@@ -3,8 +3,12 @@
 @tailwind utilities;
 
 @layer base {
-  * {
+  html {
     scroll-behavior: smooth;
+  }
+
+  section[id] {
+    scroll-margin-top: 4rem;
   }
 
   body {
@@ -64,4 +68,15 @@
   border-radius: 50%;
   background: white;
   animation: pulse-slow 3s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float,
+  .animate-bounce,
+  .star {
+    animation: none;
+  }
 }
