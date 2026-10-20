@@ -17,8 +17,9 @@ export default function About() {
           <p className="text-slate-300 text-lg leading-relaxed mb-4">
             I'm a Computer Science graduate from the University of Delaware (GPA 3.6, 5× Dean's List)
             with a concentration in Artificial Intelligence and Robotics. I build full-stack web
-            applications, AI-powered tools, and data pipelines — and I co-founded an educational
-            gaming startup called ExoCollect that ships to real users.
+            applications, AI-powered tools, and data pipelines. Most recently I built Dead Orbit, a
+            daily murder mystery where every suspect is an LLM running entirely in your browser, and
+            I co-founded ExoCollect, an educational gaming startup that ships to real users.
           </p>
           <p className="text-slate-400 leading-relaxed">
             My work spans from fine-tuning large language models and evaluating Vision-Language Models

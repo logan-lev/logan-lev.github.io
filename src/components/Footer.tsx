@@ -5,7 +5,7 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <p className="text-xl font-bold gradient-text">Logan Levine</p>
-            <p className="text-slate-400 text-sm mt-1">Full-Stack Developer & AI Enthusiast</p>
+            <p className="text-slate-400 text-sm mt-1">Full-Stack Developer building with LLMs</p>
           </div>
 
           <div className="flex flex-wrap gap-6 justify-center">

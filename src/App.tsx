@@ -48,6 +48,14 @@ function Navbar() {
             </a>
           ))}
           <a
+            href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm text-slate-400 hover:text-white transition-colors"
+          >
+            Resume
+          </a>
+          <a
             href="mailto:loganlevine29@gmail.com"
             className="text-sm px-4 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-violet-600 text-white font-medium hover:opacity-90 transition-opacity"
           >
@@ -84,6 +92,15 @@ function Navbar() {
               {label}
             </a>
           ))}
+          <a
+            href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-slate-300 hover:text-white transition-colors"
+            onClick={() => setMenuOpen(false)}
+          >
+            Resume
+          </a>
           <a
             href="mailto:loganlevine29@gmail.com"
             className="text-sm px-4 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-violet-600 text-white font-medium text-center"

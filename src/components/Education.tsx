@@ -48,7 +48,7 @@ export default function Education() {
           </div>
 
           <div className="flex flex-wrap gap-2 mb-4">
-            {['Python', 'BeautifulSoup', 'HTML', 'Data Cleaning'].map((t) => (
+            {['Scrapy', 'Python', 'Playwright'].map((t) => (
               <span key={t} className="text-xs px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">
                 {t}
               </span>
@@ -57,9 +57,8 @@ export default function Education() {
 
           <ul className="space-y-2">
             {[
-              'Designed and built a scalable web scraper to aggregate hydrogen-related course data from 50+ U.S. university catalogs, enabling nationwide program analysis.',
-              'Standardized and cleaned academic program data to reduce manual research effort and improve consistency across institutions.',
-              'Delivered a structured dataset that supported outreach strategy and informed curriculum development for clean energy initiatives.',
+              'Collaborated with a team to build a web scraper targeting university course catalogs nationwide, automating data collection and cleaning via Python, Playwright, and HTML parsing to identify hydrogen-related programs.',
+              'Produced a structured, scalable dataset and delivered findings to the Center for Clean Hydrogen to inform outreach strategy and curriculum development.',
             ].map((b, i) => (
               <li key={i} className="text-slate-300 text-sm leading-relaxed flex gap-2">
                 <span className="text-emerald-400 mt-1 flex-shrink-0">›</span>

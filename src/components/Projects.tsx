@@ -13,9 +13,10 @@ const projects = [
   {
     title: 'ExoCollect',
     description:
-      'An educational gaming platform that procedurally generates virtual planets for hands-on astronomy learning. Features user authentication, player profiles, progression systems, and competitive leaderboards. Deployed to production.',
-    tags: ['Django', 'JavaScript', 'Python', 'REST APIs', 'SQLite'],
+      'An educational gaming platform that procedurally generates virtual planets for hands-on astronomy learning. Features user authentication, player profiles, progression systems, and competitive leaderboards. Live public demo.',
+    tags: ['Django', 'Python', 'PostgreSQL', 'JavaScript', 'REST APIs'],
     github: 'https://github.com/logan-lev/exocollect',
+    live: 'https://exocollect.org',
     gradient: 'from-indigo-500 to-violet-600',
     icon: '🪐',
     badge: 'Alpha',
@@ -26,6 +27,7 @@ const projects = [
       'A sophisticated D&D 5e character creation and management web app. Multi-step character builder with live feedback, searchable item catalog, inventory management, auto-generated attacks, and currency handling.',
     tags: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS'],
     github: 'https://github.com/logan-lev/companion-crafter-v3',
+    live: 'https://companioncrafter.vercel.app',
     gradient: 'from-violet-500 to-purple-600',
     icon: '⚔️',
     badge: null,
@@ -43,8 +45,8 @@ const projects = [
   {
     title: 'Hydrogen Workforce Scraper',
     description:
-      'University of Delaware capstone in partnership with EPRI. A modular web scraping pipeline tracking hydrogen-related university courses nationwide — processed 50+ universities with 92% coverage of priority institutions.',
-    tags: ['Python', 'BeautifulSoup', 'Data Cleaning', 'Makefile'],
+      'University of Delaware capstone for the Center for Clean Hydrogen. A team-built web scraper targeting university course catalogs nationwide, automating data collection and cleaning to identify hydrogen-related programs and inform outreach and curriculum development.',
+    tags: ['Scrapy', 'Python', 'Playwright'],
     github: 'https://github.com/logan-lev/capstone_project',
     gradient: 'from-yellow-500 to-orange-500',
     icon: '⚗️',

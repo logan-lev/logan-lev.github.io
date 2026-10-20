@@ -56,7 +56,7 @@ export default function Hero() {
         </h1>
 
         <p className="text-xl md:text-2xl text-slate-300 font-medium mb-4">
-          Full-Stack Developer &amp; AI Enthusiast
+          Full-Stack Developer building with LLMs
         </p>
 
         <p className="text-slate-400 text-lg max-w-2xl mx-auto mb-10">
@@ -70,6 +70,14 @@ export default function Hero() {
             className="px-8 py-3 rounded-full bg-gradient-to-r from-indigo-500 to-violet-600 text-white font-semibold hover:opacity-90 transition-opacity shadow-lg shadow-indigo-500/30"
           >
             View Projects
+          </a>
+          <a
+            href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-8 py-3 rounded-full glass text-white font-semibold hover:bg-white/10 transition-colors"
+          >
+            Resume
           </a>
           <a
             href="mailto:loganlevine29@gmail.com"
