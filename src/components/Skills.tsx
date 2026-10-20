@@ -11,14 +11,14 @@ const skillGroups = [
     icon: '🤖',
     color: 'from-violet-500/20 to-violet-500/5 border-violet-500/20',
     tagColor: 'bg-violet-500/10 text-violet-300 border border-violet-500/20',
-    skills: ['Hugging Face Transformers', 'Scikit-learn', 'PEFT', 'LoRA', 'Vision-Language Models', 'Model Fine-Tuning', 'Model Evaluation'],
+    skills: ['Hugging Face Transformers', 'Scikit-learn', 'PEFT', 'LoRA', 'Vision-Language Models', 'Model Fine-Tuning', 'Model Evaluation', 'WebLLM', 'WebGPU', 'Prompt Engineering'],
   },
   {
     label: 'Tools & Platforms',
     icon: '🛠️',
     color: 'from-cyan-500/20 to-cyan-500/5 border-cyan-500/20',
     tagColor: 'bg-cyan-500/10 text-cyan-300 border border-cyan-500/20',
-    skills: ['Git', 'GitHub', 'REST APIs', 'Oracle DB', 'SQLite', 'Unit Testing', 'Vite', 'Tailwind CSS', 'UI/UX'],
+    skills: ['Git', 'GitHub', 'REST APIs', 'Oracle DB', 'SQLite', 'Unit Testing', 'Vitest', 'GitHub Actions', 'Vite', 'Tailwind CSS', 'UI/UX'],
   },
 ]
 
